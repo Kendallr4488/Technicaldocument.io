@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ | Technical Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <nav id="navbar">
+        <h1 class="logo">C++<span>DOCS</span></h1>
+
+        <p class="nav-label">DOCUMENTATION MENU</p>
+
+        <a href="#intro">01. Introduction</a>
+        <a href="#setup">02. Getting Started</a>
+        <a href="#syntax">03. Syntax Overview</a>
+        <a href="#variables">04. Variables & Data Types</a>
+        <a href="#functions">05. Functions</a>
+        <a href="#oop">06. Object-Oriented Programming</a>
+        <a href="#examples">07. Code Examples</a>
+        <a href="#tips">08. Best Practices</a>
+
+        <div class="sidebar-bottom">
+            <p>TECHNICAL DOCUMENTATION</p>
+            <h3>Version 1.0</h3>
+            <span>Built for Developers</span>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-doc">
+
+        <header class="hero">
+            <div class="hero-tag">PROGRAMMING LANGUAGE / DOCUMENTATION</div>
+
+            <h1>Mastering <span>C++</span></h1>
+
+            <p>
+                A technical guide to understanding the fundamentals,
+                syntax, and powerful features of the C++ programming language.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#intro" class="primary-btn">Explore Documentation →</a>
+                <a href="#examples" class="secondary-btn">View Code Examples</a>
+            </div>
+        </header>
+
+        <!-- INTRODUCTION -->
+        <section id="intro" class="main-section">
+            <div class="section-number">01 / OVERVIEW</div>
+            <h2>Introduction to C++</h2>
+
+            <p>
+                C++ is a powerful, general-purpose programming language
+                used to develop software, applications, video games,
+                operating systems, and more. It was developed by
+                Bjarne Stroustrup and builds upon the C programming language.
+            </p>
+
+            <p>
+                C++ is known for its speed, efficiency, flexibility,
+                and ability to provide programmers with control over
+                computer memory and system resources.
+            </p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>01</h3>
+                    <h4>High Performance</h4>
+                    <p>C++ allows programs to run efficiently and quickly.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>02</h3>
+                    <h4>Versatility</h4>
+                    <p>Used in gaming, software, robotics, and applications.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>03</h3>
+                    <h4>Object Oriented</h4>
+                    <p>Supports classes, objects, inheritance, and polymorphism.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GETTING STARTED -->
+        <section id="setup" class="main-section">
+            <div class="section-number">02 / INSTALLATION</div>
+            <h2>Getting Started</h2>
+
+            <p>
+                Before writing C++ programs, you need a code editor
+                and a C++ compiler. A compiler translates your
+                written code into instructions the computer can execute.
+            </p>
+
+            <h3>Tools You Will Need</h3>
+
+            <ul>
+                <li>Visual Studio Code or another code editor.</li>
+                <li>A C++ compiler such as GCC or Microsoft Visual C++.</li>
+                <li>A computer running Windows, macOS, or Linux.</li>
+            </ul>
+
+            <h3>Creating Your First Program</h3>
+
+            <p>
+                Create a new file named <b>main.cpp</b>.
+                This is where you will write your first C++ program.
+            </p>
+
+            <pre><code>#include &lt;iostream&gt;
+
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, World!";
+    return 0;
+}</code></pre>
+
+            <p>
+                When executed, this program displays
+                "Hello, World!" on the screen.
+            </p>
+        </section>
+
+        <!-- SYNTAX -->
+        <section id="syntax" class="main-section">
+            <div class="section-number">03 / FUNDAMENTALS</div>
+            <h2>C++ Syntax Overview</h2>
+
+            <p>
+                Syntax refers to the rules and structure used when
+                writing code. Every C++ program follows certain
+                formatting and structural rules.
+            </p>
+
+            <h3>Important Syntax Elements</h3>
+
+            <ul>
+                <li><b>#include:</b> Adds libraries to your program.</li>
+                <li><b>int main():</b> The main starting point of a program.</li>
+                <li><b>cout:</b> Displays output on the screen.</li>
+                <li><b>cin:</b> Accepts input from the user.</li>
+                <li><b>;</b> Ends most C++ statements.</li>
+                <li><b>{ }:</b> Defines a block of code.</li>
+            </ul>
+
+            <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Welcome to C++!";
+    return 0;
+}</code></pre>
+
+        </section>
+
+        <!-- VARIABLES -->
+        <section id="variables" class="main-section">
+            <div class="section-number">04 / DATA MANAGEMENT</div>
+            <h2>Variables & Data Types</h2>
+
+            <p>
+                Variables are used to store information that can
+                be accessed and changed throughout a program.
+                Each variable has a specific data type.
+            </p>
+
+            <h3>Common C++ Data Types</h3>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>int</h4>
+                    <p>Stores whole numbers.</p>
+                    <code>int age = 20;</code>
+                </div>
+
+                <div class="info-card">
+                    <h4>double</h4>
+                    <p>Stores decimal numbers.</p>
+                    <code>double price = 19.99;</code>
+                </div>
+
+                <div class="info-card">
+                    <h4>char</h4>
+                    <p>Stores a single character.</p>
+                    <code>char grade = 'A';</code>
+                </div>
+
+                <div class="info-card">
+                    <h4>string</h4>
+                    <p>Stores text and words.</p>
+                    <code>string name = "Alex";</code>
+                </div>
+
+                <div class="info-card">
+                    <h4>bool</h4>
+                    <p>Stores true or false values.</p>
+                    <code>bool active = true;</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- FUNCTIONS -->
+        <section id="functions" class="main-section">
+            <div class="section-number">05 / CODE STRUCTURE</div>
+            <h2>Functions</h2>
+
+            <p>
+                Functions are reusable blocks of code designed
+                to perform specific tasks. They help organize
+                programs and prevent unnecessary repetition.
+            </p>
+
+            <h3>Example of a Function</h3>
+
+            <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+void greet() {
+    cout &lt;&lt; "Welcome to my program!";
+}
+
+int main() {
+    greet();
+    return 0;
+}</code></pre>
+
+            <p>
+                In this example, the function named greet()
+                displays a welcome message whenever it is called.
+            </p>
+        </section>
+
+        <!-- OBJECT ORIENTED PROGRAMMING -->
+        <section id="oop" class="main-section">
+            <div class="section-number">06 / ADVANCED CONCEPTS</div>
+            <h2>Object-Oriented Programming</h2>
+
+            <p>
+                Object-Oriented Programming (OOP) is a programming
+                approach that organizes code using classes and objects.
+                C++ supports several important OOP concepts.
+            </p>
+
+            <h3>Four Main Concepts</h3>
+
+            <ul>
+                <li><b>Encapsulation:</b> Combines data and functions into a class.</li>
+                <li><b>Inheritance:</b> Allows one class to receive features from another.</li>
+                <li><b>Polymorphism:</b> Allows functions or objects to behave in different ways.</li>
+                <li><b>Abstraction:</b> Hides unnecessary details and displays essential features.</li>
+            </ul>
+
+            <h3>Example of a Class</h3>
+
+            <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+class Car {
+public:
+    string brand = "BMW";
+
+    void display() {
+        cout &lt;&lt; brand;
+    }
+};
+
+int main() {
+    Car myCar;
+    myCar.display();
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <!-- CODE EXAMPLES -->
+        <section id="examples" class="main-section">
+            <div class="section-number">07 / PRACTICAL APPLICATION</div>
+            <h2>Code Examples</h2>
+
+            <p>
+                The following example demonstrates how C++ can
+                accept information from a user and display it.
+            </p>
+
+            <h3>User Input Example</h3>
+
+            <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+
+    string name;
+
+    cout &lt;&lt; "Enter your name: ";
+    cin &gt;&gt; name;
+
+    cout &lt;&lt; "Hello, " &lt;&lt; name;
+
+    return 0;
+}</code></pre>
+
+            <h3>Expected Output</h3>
+
+            <pre><code>Enter your name: Alex
+Hello, Alex</code></pre>
+
+            <p>
+                This example uses cin to receive user input
+                and cout to display the result.
+            </p>
+        </section>
+
+        <!-- BEST PRACTICES -->
+        <section id="tips" class="main-section">
+            <div class="section-number">08 / DEVELOPMENT STANDARDS</div>
+            <h2>Best Practices</h2>
+
+            <p>
+                Following good programming practices makes your
+                code easier to understand, maintain, and improve.
+            </p>
+
+            <div class="info-card practice-card">
+                <h4>01. Use Meaningful Names</h4>
+                <p>Choose variable and function names that clearly describe their purpose.</p>
+            </div>
+
+            <div class="info-card practice-card">
+                <h4>02. Keep Code Organized</h4>
+                <p>Use proper indentation and spacing to make your code readable.</p>
+            </div>
+
+            <div class="info-card practice-card">
+                <h4>03. Add Comments</h4>
+                <p>Use comments to explain important or complicated sections of code.</p>
+            </div>
+
+            <div class="info-card practice-card">
+                <h4>04. Test Your Programs</h4>
+                <p>Check your programs for errors and make sure they work correctly.</p>
+            </div>
+
+            <div class="info-card practice-card">
+                <h4>05. Avoid Repetition</h4>
+                <p>Use functions and reusable code to reduce unnecessary repetition.</p>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <h2>C++<span>DOCS</span></h2>
+            <p>Technical Documentation | Learn. Build. Create.</p>
+            <p>© 2026 C++ Documentation Project. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
